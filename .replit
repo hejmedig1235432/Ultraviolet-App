@@ -5,9 +5,6 @@ modules = ["nodejs-24"]
 [packager]
 language = "pnpm"
 
-[nix]
-channel = "stable-25_11"
-
 [debugger]
 
 [unitTest]
